@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página de Contacto</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Fuente moderna -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+  <!-- Ícono pestaña -->
+  <link rel="icon" href="img/icono.png" type="image/png">
+</head>
+<body>
+  <div class="container">
+    <!-- Ícono -->
+    <div class="icon">
+      <img src="img/icono.png" alt="Icono de contacto">
+    </div>
+
+    <!-- Encabezado -->
+    <h1>Contáctanos</h1>
+    <p class="description">Completa el formulario y recibe respuesta en menos de 24 horas.</p>
+
+    <!-- Formulario -->
+    <form class="contact-form">
+      <input type="text" placeholder="Tu nombre" required>
+      <input type="email" placeholder="Tu correo electrónico" required>
+
+      <select required>
+        <option value="" disabled selected>Selecciona un asunto</option>
+        <option value="soporte">Soporte técnico</option>
+        <option value="informacion">Más información</option>
+      </select>
+
+      <textarea placeholder="Escribe tu mensaje aquí..." required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+  </div>
+</body>
+</html>

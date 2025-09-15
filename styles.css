@@ -1,0 +1,117 @@
+/* Fuente y reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Fondo degradado */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+}
+
+/* Tarjeta estilo glassmorphism */
+.container {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 2.5rem;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.25);
+  text-align: center;
+  color: #fff;
+}
+
+/* Ícono más grande */
+.icon img {
+  width: 150px; /* antes 70px */
+  height: 150px;
+  margin-bottom: 1rem;
+}
+
+/* Encabezado */
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.description {
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+  color: #f0f0f0;
+}
+
+/* Formulario */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+/* Inputs y select */
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding: 0.9rem;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  border: 2px solid #74ebd5;
+  box-shadow: 0px 0px 10px rgba(116, 235, 213, 0.6);
+}
+
+/* Textarea */
+.contact-form textarea {
+  resize: none;
+  min-height: 120px;
+}
+
+/* Botón */
+button {
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  color: #fff;
+  border: none;
+  padding: 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0px 8px 20px rgba(102, 126, 234, 0.6);
+}
+
+/* Responsivo */
+@media (max-width: 480px) {
+  .container {
+    padding: 1.5rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .icon img {
+    width: 100px; /* ajusta en móviles */
+    height: 100px;
+  }
+}
